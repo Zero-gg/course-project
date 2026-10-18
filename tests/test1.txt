@@ -1,1 +1,5 @@
-
+Hello world! This is a test file for text frequency dictionary analysis.
+Hello again, world! Testing binary search tree: word frequency, word count, binary tree traversal.
+Word, word, and another word!
+Привет, мир! Тестовый файл для проверки частотного словаря.
+Мир прекрасен, и частотный словарь работает отлично.
