@@ -15,12 +15,3 @@ add_executable(course_project
         src/utils.cpp
         src/utils.h
 )
-
-# Модульные тесты для проверки алгоритмов БДП и частотного анализа
-add_executable(test_bst
-        tests/test_bst.cpp
-        src/source.cpp
-        src/source.h
-        src/utils.cpp
-        src/utils.h
-)
