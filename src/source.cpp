@@ -428,7 +428,7 @@ void Search_Word_Interactive(TreeNode* root) {
         }
 
         if (!is_number) {
-            // Нормализация к нижнему регистру
+            // Приведение символов к нижнему регистру
             for (char c : input_str) {
                 search_str += To_Lower_Char((unsigned char)c);
             }
