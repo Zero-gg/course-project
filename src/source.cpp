@@ -447,7 +447,7 @@ void Search_Word_Interactive(TreeNode* root) {
     }
 }
 
-// Псевдографический вывод поддерева в стиле Ron Greenberg (горизонтальная ветвящаяся структура)
+// Псевдографический вывод поддерева
 static void Print_Tree_Greenberg_Recursive(const std::string& padding, const std::string& edge, TreeNode* node, bool has_left_sibling) {
     if (node == nullptr) return;
 
