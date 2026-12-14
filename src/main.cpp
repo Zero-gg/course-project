@@ -4,12 +4,24 @@
 //
 
 #include "source.h"
+#include <clocale>
+#include <cstdlib>
 
+#ifdef _WIN32
+#include <windows.h>
+#endif
+
+// Точка входа в программу: настраивает кодировку консоли и запускает главное меню
 int main() {
-    // Настройка кодировки для корректного отображения и ввода символов кириллицы
-    setlocale(LC_ALL, "Russian");
-    system("chcp 1251 > nul");
-    system("cls");
+    // Настройка системной локали для корректной работы с кириллицей
+    std::setlocale(LC_ALL, "Russian");
+#ifdef _WIN32
+    // Установка кодовой страницы Windows-1251 для ввода и вывода в консоли Windows
+    SetConsoleCP(1251);
+    SetConsoleOutputCP(1251);
+#endif
+    // Очистка экрана консоли перед отображением интерфейса
+    std::system("cls");
 
     // Запуск интерактивного главного меню программы
     Main_Menu();

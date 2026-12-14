@@ -40,11 +40,17 @@ void Load_Data_Keyboard(TreeNode*& root);
 void Save_Data_File(TreeNode* root);
 
 // Программное сохранение частотного словаря в файл (возвращает true при успехе)
+// format_choice: 1 - форматированный отчет (.txt), 2 - список "слово: частота" (.txt), 3 - CSV (.csv)
+// Если custom_filename пуст, имя файла генерируется автоматически в каталоге output_dir
 bool Save_Dictionary_To_File(TreeNode* root, int format_choice, const std::string& custom_filename = "", std::string* out_saved_filename = nullptr, const std::string& output_dir = "output");
 
-// Функции для получения форматированных меток времени
+// Получение текущей метки времени (for_filename = true -> для имен файлов, false -> для отображения)
 std::string Get_Current_Timestamp(bool for_filename = false);
+
+// Получение метки времени в безопасном для имени файла формате "ГГГГ-ММ-ДД_ЧЧ-ММ-СС"
 std::string Get_Current_Timestamp_For_Filename();
+
+// Получение метки времени в читаемом формате "ГГГГ-ММ-ДД ЧЧ:ММ:СС" для отчетов и интерфейса
 std::string Get_Current_Timestamp_Display();
 
 // Отображение всех слов словаря в алфавитном порядке (обход дерева)
